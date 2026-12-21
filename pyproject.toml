@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bitrot-watch"
+version = "0.1.0"
+description = "Notice when files in an archive or backup silently change"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Z00mggwp" }]
+keywords = ["bitrot", "backup", "checksum", "integrity", "datahoarder"]
+
+[project.urls]
+Homepage = "https://github.com/z00mggwp/bitrot-watch"
+
+[project.scripts]
+bitrot-watch = "bitrot_watch:main"
+
+[tool.setuptools]
+py-modules = ["bitrot_watch"]
+
+[tool.ruff]
+line-length = 180
+target-version = "py39"
