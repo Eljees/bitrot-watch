@@ -34,7 +34,7 @@ Edited (2)
 
 It finds damage; it cannot repair it. Keep a second copy to restore from. Damage that happened before `start` cannot be seen.
 
-Python 3.9+, no dependencies.
+Python 3.10+, no dependencies.
 
 ## License
 

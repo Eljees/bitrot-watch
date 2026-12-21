@@ -7,7 +7,7 @@ name = "bitrot-watch"
 version = "0.1.0"
 description = "Notice when files in an archive or backup silently change"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Z00mggwp" }]
 keywords = ["bitrot", "backup", "checksum", "integrity", "datahoarder"]
@@ -23,4 +23,4 @@ py-modules = ["bitrot_watch"]
 
 [tool.ruff]
 line-length = 180
-target-version = "py39"
+target-version = "py310"
